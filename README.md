@@ -22,17 +22,17 @@
 - Profiling Basics
 - Express vs Fastify
 
-## Week 2: Agile, SDLC & Team Engineering
+## Week 2: Agile, SDLC & Team Engineering Practices
 
 **Session 3**
 
 - Waterfall vs Agile
-- Scrum, Kanban & XP
-- Sprint Lifecycle
+- Agile Values & Principles
+- Scrum vs Kanban
+- Extreme Programming (XP)
+- Sprint Lifecycle (Planning, Review, Retrospective)
 - Jira
 - Real-world SDLC Workflow
-- Git & GitHub Workflow
-- Code Review & PR Etiquette
 
 ## Weeks 2–3: Architecture, Scalability & Distributed Systems
 
@@ -90,6 +90,8 @@
 ## Additional Topics
 
 - README Writing
+- Version Control & GitHub
+- Code Review & PR Etiquette
 - Design Patterns
 - Linting & Prettier
 - Unit Testing
